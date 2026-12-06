@@ -1,0 +1,18 @@
+# data (large, licensed - download with src/download_data.py)
+data/
+# pipeline outputs
+outputs/
+# python
+__pycache__/
+*.pyc
+.venv/
+# latex build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
